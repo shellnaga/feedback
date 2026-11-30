@@ -2,6 +2,42 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/#download>.
 
+## 0.3.0 — 2026-11-29
+
+- macOS: Shell'Naga now runs natively on macOS 13 Ventura or later, as one universal app for Apple silicon and Intel Macs.
+- macOS: download the DMG from shellnaga.sh, or install it with Homebrew: brew install --cask shellnaga/tap/shellnaga.
+- macOS: the copy from the DMG updates itself from inside the app; a copy installed with Homebrew shows the command that updates it, brew upgrade --cask shellnaga.
+- macOS: drawn with Metal, with the system's window buttons and the tabs in the title bar; native full screen and Retina screens.
+- macOS: ⌘ runs the terminal's actions (⌘C, ⌘V, ⌘T, ⌘W, ⌘N, ⌘F, ⌘K, ⌘, and ⌘+ ⌘− ⌘0) and Ctrl goes to the shell; your Mac shortcuts live in their own [keybindings_macos] table.
+- macOS: Option types special characters, as in other Mac apps; keyboard.option_as_meta makes the left or the right Option work as Meta.
+- macOS: dead keys and input methods (Japanese, Chinese) with the candidates at the cursor, and secure keyboard entry while a password is asked.
+- macOS: the menu bar (Shell'Naga, Shell, Edit, View, Window, Help); ⌘Q asks before closing programs that are still running.
+- macOS: the vault's key is kept in your login Keychain, and Touch ID can open the vault instead of the master password.
+- macOS: an icon in the menu bar, notifications, progress and a menu in the Dock.
+- macOS: Start at login, ssh:// and telnet:// links, and "New Shell'Naga Tab Here" for a folder in the Finder (Services).
+- macOS: follows the system's light or dark appearance, with the translucent window background.
+- macOS: the quake window shows over every Space with a global shortcut, and a tab can be dragged out of its window or into another one.
+- macOS: VoiceOver reads the tabs, the terminal and its new output.
+- macOS: serial ports (/dev/cu.*), the Homebrew packages in Settings › Packages, and Import from Tabby (~/Library/Application Support/tabby).
+- macOS: Import Terminal.app… in Settings › Color schemes turns a Terminal.app profile (.terminal) into a color scheme.
+- macOS: anonymous statistics work as on Windows: choose All statistics, Errors only or Off in Settings › App › Privacy, or set SHELLNAGA_NO_USAGE_STATS=1.
+- SSH: cancelling a connection right as it starts no longer leaves the pane waiting for good.
+- tmux: once tmux control mode ends, Shell'Naga sends nothing more to it, so commands still queued and keys typed in a tmux pane no longer reach the shell.
+- Screen readers read a character made of several parts whole: a letter with a combining accent, an emoji with a skin tone, a flag or joined emoji.
+- Screen readers: a tab stays the same tab after it is dragged to another place, the move is announced at once, and a closed tab is no longer taken for the one now in its place.
+- Linux: Shell'Naga now sends the anonymous statistics, as on Windows: choose All statistics, Errors only or Off in Settings › App › Privacy, or set SHELLNAGA_NO_USAGE_STATS=1.
+- Linux, Wayland (KDE, sway): turning the dock on or off with a remote tab (SSH, Telnet, serial) or a package tab open now takes effect at once; the tabs move to the new window with their connections instead of waiting for them to close.
+- Linux: More fonts installs and removes fonts only in its own folder (~/.local/share/fonts/shellnaga): if that folder is a link or belongs to another account, nothing is installed there.
+- Windows: Sync no longer stops with an error when its folder is deleted while another program still has it open; it waits for the folder and goes on by itself.
+- macOS: the Dock menu opens a new window with any of your profiles.
+- Screen readers read a line that wraps at the window's edge as one line, and a letter with an accent typed in two keys as one character.
+- Choosing Errors only in Settings › App › Privacy stops sending usage details at once, also for a report already on its way.
+- If the configuration folder can't be read, the status line says so, and the settings come back by themselves once it can be read again.
+- Linux and macOS: an error reading the configuration file now shows its real cause instead of "access denied".
+- Bash shell integration keeps working beside starship, bash-preexec and set -u or set -T, and no longer changes $? or $_ for your commands.
+- Windows: cancelling the Windows Hello prompt while unlocking the vault closes it.
+- An earlier version kept after an update that couldn't be removed then is removed on a later start (Windows portable, Linux AppImage).
+
 ## 0.2.14 — 2026-11-28
 
 - Linux: the apt and dnf repositories and the GitHub release get this version, with the changes of 0.2.13, which reached only Windows and the download page.
