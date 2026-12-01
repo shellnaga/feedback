@@ -18,20 +18,26 @@ and where you report bugs and share ideas.
 ## Download
 
 - **[shellnaga.sh/#download](https://shellnaga.sh/#download)** is the official download page.
-- **[Releases](https://github.com/shellnaga/feedback/releases)** carry the same files as the site: for Windows 11
-  (64-bit) the installer (`.msi`), the `.exe` and the portable `.zip` with `SHA256SUMS.txt`; for Linux (x86_64,
-  Wayland or X11) the AppImage, which runs on any distribution, with `SHA256SUMS-linux.txt`. The in-app update check
-  uses shellnaga.sh. The download page also has the `.deb` (Debian, Ubuntu) and the `.rpm` (Fedora): installing
-  either one adds the signed Shell'Naga repository, so updates come with `apt upgrade` or `dnf upgrade`. Flathub
-  comes later.
+- **[Releases](https://github.com/shellnaga/feedback/releases)** carry the same installers as the site, byte for byte,
+  with one `SHA256SUMS` for all of them: for Windows 11 (64-bit) the installer (`.msi`) and the portable `.zip`; for
+  Linux (x86_64, Wayland or X11) the AppImage, which runs on any distribution, the `.deb` (Debian, Ubuntu) and the
+  `.rpm` (Fedora). Installing the `.deb` or the `.rpm` adds the signed Shell'Naga repository, so updates come with
+  `apt upgrade` or `dnf upgrade`. The in-app update check uses shellnaga.sh. Releases before 0.3.0 have one checksum
+  file per system (`SHA256SUMS.txt`, `SHA256SUMS-linux.txt`).
 - **Scoop** (Windows): `scoop bucket add shellnaga https://github.com/shellnaga/scoop-shellnaga`, then
   `scoop install shellnaga/shellnaga`.
-- Verify a download: on Windows, `Get-FileHash .\shellnaga-<version>-x64-setup.msi` and compare it with
-  `SHA256SUMS.txt`; on Linux, `sha256sum -c --ignore-missing SHA256SUMS-linux.txt` in the folder of the AppImage.
-- For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg` and its
-  `SHA256SUMS-macos.txt`. Verify it with `shasum -a 256 shellnaga-<version>-universal.dmg`. The app is not notarized
+- For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg`. The app is not notarized
   by Apple yet, so macOS asks you to confirm the first time you open it: System Settings › Privacy & Security › Open
   Anyway ([steps](https://shellnaga.sh/#gatekeeper)).
+
+## Verify a download
+
+Every release has one `SHA256SUMS` next to the installers. Download it to the folder of the installer, then:
+
+- Windows: `(Get-FileHash .\shellnaga-<version>-x64-setup.msi).Hash`, and compare it with the line of the file in
+  `SHA256SUMS`.
+- Linux: `sha256sum -c --ignore-missing SHA256SUMS`.
+- macOS: `grep universal.dmg SHA256SUMS | shasum -a 256 -c`.
 
 ## Linux package repository
 
