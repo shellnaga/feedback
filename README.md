@@ -17,7 +17,7 @@ and where you report bugs and share ideas.
 
 ## Download
 
-- **[shellnaga.sh/#download](https://shellnaga.sh/#download)** is the official download page.
+- **[shellnaga.sh/#download](https://shellnaga.sh/?utm_source=github&utm_medium=readme#download)** is the official download page.
 - **[Releases](https://github.com/shellnaga/feedback/releases)** carry the same installers as the site, byte for byte,
   with one `SHA256SUMS` for all of them: for Windows 11 (64-bit) the installer (`.msi`) and the portable `.zip`; for
   Linux (x86_64, Wayland or X11) the AppImage, which runs on any distribution, the `.deb` (Debian, Ubuntu) and the
@@ -28,7 +28,7 @@ and where you report bugs and share ideas.
   `scoop install shellnaga/shellnaga`.
 - For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg`. The app is not notarized
   by Apple yet, so macOS asks you to confirm the first time you open it: System Settings › Privacy & Security › Open
-  Anyway ([steps](https://shellnaga.sh/#gatekeeper)).
+  Anyway ([steps](https://shellnaga.sh/?utm_source=github&utm_medium=readme#gatekeeper)).
 
 ## Verify a download
 
@@ -41,7 +41,7 @@ Every release has one `SHA256SUMS` next to the installers. Download it to the fo
 
 ## Linux package repository
 
-The `.deb` and the `.rpm` from the [download page](https://shellnaga.sh/#download) set this up on their own: the
+The `.deb` and the `.rpm` from the [download page](https://shellnaga.sh/?utm_source=github&utm_medium=readme#download) set this up on their own: the
 package carries the public key of the repository and adds the source when it installs, so `sudo apt upgrade` or
 `sudo dnf upgrade` keeps Shell'Naga up to date. It adds nothing when you already set the repository up by hand, and
 removing the package removes the source it added.
