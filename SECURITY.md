@@ -16,7 +16,7 @@ if you want. Please give us reasonable time to ship a fix before you disclose th
 
 ## Supported versions
 
-Only the latest release, available at [shellnaga.sh/#download](https://shellnaga.sh/#download), receives
+Only the latest release, available at [shellnaga.sh/#download](https://shellnaga.sh/?utm_source=github&utm_medium=security#download), receives
 security fixes. The in-app update check tells you when a new version is out.
 
 ## Scope

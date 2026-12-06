@@ -1,6 +1,14 @@
 # Changelog
 
-All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/#download>.
+All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
+
+## 0.3.1 — 2026-12-05
+
+- Links open the way your system opens items: with a double click (or a single click, if File Explorer is set to open items with one click on Windows). Ctrl+click (⌘+click on macOS) still opens a link. Choose Double click, Single click or Ctrl+click only in Settings › Terminal › Open links with.
+- Ctrl+W now closes the tab while a full-screen program runs in it, such as Claude Code, vim or less: it asks first, as the tab's × does. To give Ctrl+W back to the program, set "ctrl+w" = "none" in Key bindings.
+- Single click: the click that brings the window to the front no longer opens the link under the pointer.
+- tmux: with tmux.close_tab = "kill", Ctrl+W asks before closing a tmux window where a full-screen program runs.
+- Linux: the third-party notices no longer list components that only the Windows version uses.
 
 ## 0.3.0 — 2026-11-29
 

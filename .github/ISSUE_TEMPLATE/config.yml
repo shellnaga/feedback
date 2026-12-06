@@ -7,5 +7,5 @@ contact_links:
     url: mailto:support@shellnaga.sh
     about: Report a vulnerability by email. Please do not open a public issue for it.
   - name: Download Shell'Naga
-    url: https://shellnaga.sh/#download
+    url: https://shellnaga.sh/?utm_source=github&utm_medium=issue-template#download
     about: The official download page.
