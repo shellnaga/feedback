@@ -2,6 +2,16 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.2 — 2026-12-07
+
+- macOS: every default shortcut of Windows now has its own on the Mac, as a rule with ⌘ in place of Ctrl: ⌘⇧O opens Connect…, ⌘⇧B shows the sidebar, ⌘⇧E opens the profile menu and ⌘⇧/ lists all the shortcuts. Connect… is also in the Shell menu.
+- The tab bar follows your system's style unless you chose one: on Windows, that is now separate tabs with rounded tops. To go back to the single rounded bar, choose the Mac style in Settings › Window › Tabs › Style.
+- macOS: SF Mono, the font of the Mac's Terminal, is in the font list, with nothing to install.
+- macOS: while new tabs open another shell, Settings › Shell has a Use zsh button that makes zsh the default in one click.
+- The window opacity goes down to 20% (it stopped at 40%).
+- Mac tab style: the new tab, menu, settings and sidebar buttons have the same size and spacing, with the icon in the center.
+- macOS and Linux: the sidebar button and some Settings pages show the icons they were missing.
+
 ## 0.3.1 — 2026-12-05
 
 - Links open the way your system opens items: with a double click (or a single click, if File Explorer is set to open items with one click on Windows). Ctrl+click (⌘+click on macOS) still opens a link. Choose Double click, Single click or Ctrl+click only in Settings › Terminal › Open links with.
