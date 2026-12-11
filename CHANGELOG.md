@@ -2,6 +2,16 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.3 — 2026-12-11
+
+- Window colors: the bar, tabs and menus now follow your color scheme, unless you chose otherwise. To go back to Shell'Naga's own colors, choose Shell'Naga in Settings › Appearance › Window colors.
+- A window with opacity below 100% now blurs what is behind it, where the system can. To see through it as before, choose Transparent, no blur in Settings › Window › Background.
+- When a program ends without turning off mouse reports, as when an SSH connection drops, the next prompt turns them off: moving the mouse no longer types stray characters. It needs shell integration.
+- Tab bar: larger button icons, a softer close button, and outlines that stay sharp at every display scale.
+- macOS and Linux: your home folder shows as ~ in the title.
+- Linux: fixed a rare crash on X11, when two parts of the app connected to the display at the same time.
+- Windows: the Microsoft Store copy no longer asks for special access to your files. If you already use Shell'Naga on this computer, it keeps your settings; otherwise they are in the package's own folder.
+
 ## 0.3.2 — 2026-12-07
 
 - macOS: every default shortcut of Windows now has its own on the Mac, as a rule with ⌘ in place of Ctrl: ⌘⇧O opens Connect…, ⌘⇧B shows the sidebar, ⌘⇧E opens the profile menu and ⌘⇧/ lists all the shortcuts. Connect… is also in the Shell menu.
