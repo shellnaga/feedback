@@ -2,6 +2,14 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.4 — 2026-12-16
+
+- Claude Code status line: a new look, with bars for the context and for each quota, ↻ with the time to a quota's reset, ▲ before the cost and ◆ before today's tokens (Codex's next to them). The default meter is now Blocks.
+- Claude Code status line: while Shell'Naga draws it, Claude Code refreshes it every 3 seconds, so a layout change, today's tokens and a quota reset show without waiting for the next answer. Disconnect still gives your file back, with your own interval if you had one.
+- Claude Code status line: today's tokens now show even with Shell'Naga closed, and the line shows only the agents you turned on in Settings › Agent usage.
+- Homebrew: zsh now gets the command typed in the new tab even when your .zshrc does not load shell integration. When a shell still does not take it, a sheet shows the command to type and, if shell integration is off, points to Turn on shell integration. It also waits up to 15 seconds for a shell that starts slowly.
+- The local MCP server keeps accepting connections after a brief "too many open files" error, instead of going deaf until Shell'Naga restarts.
+
 ## 0.3.3 — 2026-12-11
 
 - Window colors: the bar, tabs and menus now follow your color scheme, unless you chose otherwise. To go back to Shell'Naga's own colors, choose Shell'Naga in Settings › Appearance › Window colors.
