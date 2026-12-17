@@ -2,6 +2,10 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.5 — 2026-12-16
+
+- Windows: Packages no longer shows an empty output for a command that finished while the computer was busy.
+
 ## 0.3.4 — 2026-12-16
 
 - Claude Code status line: a new look, with bars for the context and for each quota, ↻ with the time to a quota's reset, ▲ before the cost and ◆ before today's tokens (Codex's next to them). The default meter is now Blocks.
