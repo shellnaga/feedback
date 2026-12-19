@@ -2,6 +2,11 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.7 — 2026-12-19
+
+- Agent usage: turning on Claude Code in it, or changing the status line that Shell'Naga draws, now also asks to connect to Claude Code, as none of it shows there before that.
+- macOS: Agent usage now recognizes Claude Code from its native installer in a tab whose shell does not report the running command.
+
 ## 0.3.6 — 2026-12-19
 
 - macOS: the Shell'Naga icon and name no longer show at the left of the title bar, beside the window buttons.
