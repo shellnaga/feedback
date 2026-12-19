@@ -2,6 +2,13 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.6 — 2026-12-19
+
+- macOS: the Shell'Naga icon and name no longer show at the left of the title bar, beside the window buttons.
+- A tab's close button now fades in when the pointer comes onto the tab, as on the Mac.
+- Agent usage: turning it on asks right away to connect Claude Code's status line, which the line needs to show.
+- Homebrew: Update, Update all and Update Homebrew now run inside Shell'Naga, with their progress in the panel. An update that asks for a password opens in a terminal tab, where you can type it.
+
 ## 0.3.5 — 2026-12-16
 
 - Windows: Packages no longer shows an empty output for a command that finished while the computer was busy.
