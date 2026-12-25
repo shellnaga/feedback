@@ -2,6 +2,11 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.8 — 2026-12-25
+
+- macOS: Shell'Naga is now signed with a Developer ID and notarized by Apple, so it opens the first time without a trip to Privacy & Security.
+- macOS: an update is now installed only if it carries Shell'Naga's Apple signature, besides the checks it already had.
+
 ## 0.3.7 — 2026-12-19
 
 - Agent usage: turning on Claude Code in it, or changing the status line that Shell'Naga draws, now also asks to connect to Claude Code, as none of it shows there before that.
