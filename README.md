@@ -26,9 +26,8 @@ and where you report bugs and share ideas.
   file per system (`SHA256SUMS.txt`, `SHA256SUMS-linux.txt`).
 - **Scoop** (Windows): `scoop bucket add shellnaga https://github.com/shellnaga/scoop-shellnaga`, then
   `scoop install shellnaga/shellnaga`.
-- For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg`. The app is not notarized
-  by Apple yet, so macOS asks you to confirm the first time you open it: System Settings › Privacy & Security › Open
-  Anyway ([steps](https://shellnaga.sh/?utm_source=github&utm_medium=readme#gatekeeper)).
+- For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg`,
+  signed with a Developer ID and notarized by Apple.
 
 ## Verify a download
 
