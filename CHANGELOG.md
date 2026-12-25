@@ -2,6 +2,12 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.9 — 2026-12-25
+
+- New Settings › Skills page: find skills for Claude Code and Codex by downloads, trend or GitHub stars, install them, turn them on or off, update and remove them.
+- Chocolatey packages now install, update and uninstall inside Shell'Naga, with no tab or window: Windows asks for permission once and the page shows the progress and the result.
+- Agent usage: the day's total of tokens shows up sooner after the app opens.
+
 ## 0.3.8 — 2026-12-25
 
 - macOS: Shell'Naga is now signed with a Developer ID and notarized by Apple, so it opens the first time without a trip to Privacy & Security.
