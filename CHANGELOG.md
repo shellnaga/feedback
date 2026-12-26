@@ -2,6 +2,14 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.10 — 2026-12-25
+
+- New tab button: on macOS and Linux it stays in place at the end of the tab bar instead of following the last tab.
+- Tabs: on macOS and Linux the close button and the highlight under the pointer now fade in and out.
+- Notices: updates and other notices are now a card in the corner of the window, and the terminal keeps its size.
+- What's new: easier to read, and only with what matters on your system.
+- macOS: Reduce motion in System Settings now turns the animations off.
+
 ## 0.3.9 — 2026-12-25
 
 - New Settings › Skills page: find skills for Claude Code and Codex by downloads, trend or GitHub stars, install them, turn them on or off, update and remove them.
