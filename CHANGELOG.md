@@ -2,6 +2,10 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.11 — 2026-12-26
+
+- Screen readers: notices are read out when they appear, and their buttons can be reached and pressed.
+
 ## 0.3.10 — 2026-12-25
 
 - New tab button: on macOS and Linux it stays in place at the end of the tab bar instead of following the last tab.
