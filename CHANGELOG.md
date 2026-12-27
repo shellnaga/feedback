@@ -2,6 +2,12 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.12 — 2026-12-27
+
+- Projects sidebar: pin the folders you work on, and one click goes back to their tab or opens a terminal there. Ctrl+Shift+H switches between projects and profiles.
+- Claude Code: each project shows when it is working, waiting for you, finished or stopped with an error. Ctrl+Shift+Y goes to the one that needs you.
+- Projects: the git branch in the list, a colour, an icon and a shell for each one, and folders dropped on the sidebar are added.
+
 ## 0.3.11 — 2026-12-26
 
 - Screen readers: notices are read out when they appear, and their buttons can be reached and pressed.
