@@ -2,6 +2,12 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.13 — 2026-12-28
+
+- Skills: read what a skill tells the agent before you install it. Details shows its text, license and files, with a link to GitHub.
+- Projects: with two or more agents in a project, each one gets its own row, and a click goes to it.
+- Projects: the branch beside the name, how long an agent has been working or waiting, how far it is, and a ring that turns while it works.
+
 ## 0.3.12 — 2026-12-27
 
 - Projects sidebar: pin the folders you work on, and one click goes back to their tab or opens a terminal there. Ctrl+Shift+H switches between projects and profiles.
