@@ -2,6 +2,12 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.14 — 2026-12-29
+
+- Projects: the tab strip shows only the tabs of the project you are in, and tabs with no project have their own place, Loose tabs. Ctrl+T opens in the project, Ctrl+Shift+T outside it.
+- Projects: a project with two or more tabs lists them under its name, to open or fold, and it can have an emoji for an icon.
+- Claude Code plans: read the plan in a panel beside the terminal, comment on any part of it, ask for changes or approve it there. A new version shows what changed. Turn it on in Settings › Agent usage.
+
 ## 0.3.13 — 2026-12-28
 
 - Skills: read what a skill tells the agent before you install it. Details shows its text, license and files, with a link to GitHub.
