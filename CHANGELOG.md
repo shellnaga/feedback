@@ -2,6 +2,12 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.15 — 2026-12-29
+
+- Projects: switching the sidebar between Projects and Profiles no longer changes the tabs you see, and Loose tabs is now called No project.
+- Skills: a cleaner list, with the buttons only on the row you are on, and the details of a skill scroll smoothly.
+- Packages: the page says what Chocolatey is doing and what it did, with the name and version of the package, instead of its raw output.
+
 ## 0.3.14 — 2026-12-29
 
 - Projects: the tab strip shows only the tabs of the project you are in, and tabs with no project have their own place, Loose tabs. Ctrl+T opens in the project, Ctrl+Shift+T outside it.
