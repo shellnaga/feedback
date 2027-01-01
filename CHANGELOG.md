@@ -2,6 +2,14 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.16 — 2027-01-01
+
+- Split panes: with the pointer at the top of a pane, buttons to move, split, maximize and close it. The divider is easier to grab, and a double click on it makes the panes the same size. Settings › Window turns the buttons off.
+- Projects: put projects in groups you can fold, and drag projects and groups into the order you want. Each tab in the sidebar now takes a single line.
+- Agents: the app's icon shows how many agents are waiting for you, and Settings › Agent usage can link each pane to its own Claude Code session.
+- Terminal: moving the mouse no longer types stray characters at the prompt after a program or an SSH connection ends without cleaning up.
+- macOS: a single icon in the Dock after an update, Ctrl+Tab switches tabs, and programs in the terminal can ask for the microphone and control other apps.
+
 ## 0.3.15 — 2026-12-29
 
 - Projects: switching the sidebar between Projects and Profiles no longer changes the tabs you see, and Loose tabs is now called No project.
