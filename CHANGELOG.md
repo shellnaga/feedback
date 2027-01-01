@@ -2,6 +2,11 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.17 — 2027-01-01
+
+- Projects: every tab sits under its project in the sidebar, even when there is only one, and a small × on its row closes it.
+- Tabs: closing the last tab opens a new terminal instead of closing the app. Close the window, or type exit, to leave.
+
 ## 0.3.16 — 2027-01-01
 
 - Split panes: with the pointer at the top of a pane, buttons to move, split, maximize and close it. The divider is easier to grab, and a double click on it makes the panes the same size. Settings › Window turns the buttons off.

@@ -28,6 +28,7 @@ and where you report bugs and share ideas.
   `scoop install shellnaga/shellnaga`.
 - For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg`,
   signed with a Developer ID and notarized by Apple.
+- Homebrew: `brew install --cask shellnaga/tap/shellnaga`.
 
 ## Verify a download
 
