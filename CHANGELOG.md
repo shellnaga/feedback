@@ -2,6 +2,12 @@
 
 All notable changes to Shell'Naga, newest first. Downloads and checksums: [Releases](https://github.com/shellnaga/feedback/releases) or <https://shellnaga.sh/?utm_source=github&utm_medium=changelog#download>.
 
+## 0.3.18 — 2027-01-02
+
+- Projects: the × on a tab's row in the sidebar lights up under the pointer, and only the box that lights up closes the tab.
+- Sidebar: Projects and Profiles have icons beside their names.
+- Notices: the pointer is an arrow over the update card and other notices, not the text cursor.
+
 ## 0.3.17 — 2027-01-01
 
 - Projects: every tab sits under its project in the sidebar, even when there is only one, and a small × on its row closes it.
