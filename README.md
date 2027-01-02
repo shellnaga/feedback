@@ -1,43 +1,82 @@
 <p align="center"><img src="logo.svg" width="96" height="96" alt="Shell'Naga logo"></p>
 
-# Shell'Naga
+<h1 align="center">Shell'Naga</h1>
 
-A native terminal and SSH client, written in Rust. Tabs and split panes, WSL, PowerShell, Git Bash and cmd in one
-window, a native SSH client with jump hosts, SFTP, mosh and tmux, drawn on the GPU. Free, no account.
+<p align="center">A native terminal and SSH client, written in Rust. Free, no account.</p>
 
-It runs on:
+<p align="center">
+  <a href="https://shellnaga.sh/?utm_source=github&amp;utm_medium=readme#download"><b>Download</b></a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/shellnaga/feedback/issues/new/choose">Report a bug</a> ·
+  <a href="https://github.com/shellnaga/feedback/discussions/categories/ideas">Share an idea</a>
+</p>
 
-- Windows 11, 64-bit
-- Linux x86_64, with Wayland or X11
-- macOS 13 Ventura or later, on Apple silicon and Intel (one universal app)
+<p align="center"><img src="screenshot.png" width="860" alt="Shell'Naga on Windows with three tabs open: a git status and a passing test run in the first one"></p>
 
-**The source code is not in this repository.** Shell'Naga is closed-source software distributed under its
-[license agreement](https://shellnaga.sh/eula). This repository is where we publish release notes and installers
-and where you report bugs and share ideas.
+> **The source code is not in this repository.** Shell'Naga is closed-source software under its
+> [license agreement](https://shellnaga.sh/eula), free at home and at work. Here you find the releases, the changelog
+> and the place to report bugs and share ideas.
 
-## Download
+## What it does
 
-- **[shellnaga.sh/#download](https://shellnaga.sh/?utm_source=github&utm_medium=readme#download)** is the official download page.
-- **[Releases](https://github.com/shellnaga/feedback/releases)** carry the same installers as the site, byte for byte,
-  with one `SHA256SUMS` for all of them: for Windows 11 (64-bit) the installer (`.msi`) and the portable `.zip`; for
-  Linux (x86_64, Wayland or X11) the AppImage, which runs on any distribution, the `.deb` (Debian, Ubuntu) and the
-  `.rpm` (Fedora). Installing the `.deb` or the `.rpm` adds the signed Shell'Naga repository, so updates come with
-  `apt upgrade` or `dnf upgrade`. The in-app update check uses shellnaga.sh. Releases before 0.3.0 have one checksum
-  file per system (`SHA256SUMS.txt`, `SHA256SUMS-linux.txt`).
-- **Scoop** (Windows): `scoop bucket add shellnaga https://github.com/shellnaga/scoop-shellnaga`, then
-  `scoop install shellnaga/shellnaga`.
-- For the Mac, the Releases also carry the universal disk image `shellnaga-<version>-universal.dmg`,
-  signed with a Developer ID and notarized by Apple.
-- Homebrew: `brew install --cask shellnaga/tap/shellnaga`.
+- **Local shells** in tabs and split panes: PowerShell, cmd, WSL and Git Bash on Windows, and your own shell on the other systems.
+- **SSH** with saved profiles, an encrypted password vault, jump hosts, port forwarding and SSH agents.
+- **SFTP** in a side panel, on the connection you already have open.
+- **mosh** and **tmux -CC**, with tmux windows as tabs.
+- **Serial, telnet and raw TCP** for routers, switches and boards.
+- **Coding agents**: a sidebar shows which one is working, waiting for you or done.
 
-## Verify a download
+The interface is in English, Spanish and Portuguese. See how it [compares with other terminals](https://shellnaga.sh/compare).
 
-Every release has one `SHA256SUMS` next to the installers. Download it to the folder of the installer, then:
+## Install
 
-- Windows: `(Get-FileHash .\shellnaga-<version>-x64-setup.msi).Hash`, and compare it with the line of the file in
+The [download page](https://shellnaga.sh/?utm_source=github&utm_medium=readme#download) picks the right file for you. The [releases](https://github.com/shellnaga/feedback/releases/latest)
+have the same files, byte for byte.
+
+| System | Requirements | Files | Package manager |
+|---|---|---|---|
+| Windows | Windows 11, 64-bit | `.msi` installer, portable `.zip` | Scoop |
+| macOS | macOS 13 Ventura or later, Apple silicon or Intel | universal `.dmg`, signed and notarized by Apple | Homebrew |
+| Linux | x86_64, Wayland or X11 | `.deb` (Debian, Ubuntu), `.rpm` (Fedora), AppImage (other distributions) | apt or dnf |
+
+Scoop, on Windows:
+
+```powershell
+scoop bucket add shellnaga https://github.com/shellnaga/scoop-shellnaga
+scoop install shellnaga/shellnaga
+```
+
+Homebrew, on macOS:
+
+```sh
+brew install --cask shellnaga/tap/shellnaga
+```
+
+On Linux, install the `.deb` or the `.rpm` once and updates come with `apt upgrade` or `dnf upgrade`
+([details](#linux-package-repository)).
+
+The Windows files are not code-signed yet, so SmartScreen may ask on the first run (More info, then Run anyway).
+You can check the file first:
+
+### Verify a download
+
+Each release has a `SHA256SUMS` file. Download it to the same folder as the installer, then:
+
+- Windows: run `(Get-FileHash .\shellnaga-<version>-x64-setup.msi).Hash` and compare it with the line of the file in
   `SHA256SUMS`.
-- Linux: `sha256sum -c --ignore-missing SHA256SUMS`.
-- macOS: `grep universal.dmg SHA256SUMS | shasum -a 256 -c`.
+- macOS: `grep universal.dmg SHA256SUMS | shasum -a 256 -c`
+- Linux: `sha256sum -c --ignore-missing SHA256SUMS`
+
+Releases before 0.3.0 have one checksum file per system (`SHA256SUMS.txt`, `SHA256SUMS-linux.txt`).
+
+## Bugs, ideas and questions
+
+- **Something is broken:** [open a bug report](https://github.com/shellnaga/feedback/issues/new/choose).
+- **An idea:** post it in [Ideas](https://github.com/shellnaga/feedback/discussions/categories/ideas), or vote for one that is there.
+- **A question:** ask in [Q&A](https://github.com/shellnaga/feedback/discussions/categories/q-a).
+- **A security problem:** do not post it here. Follow the [security policy](SECURITY.md).
+
+Issues and discussions are public: leave out passwords, private keys, host names and other personal data.
 
 ## Linux package repository
 
@@ -45,6 +84,9 @@ The `.deb` and the `.rpm` from the [download page](https://shellnaga.sh/?utm_sou
 package carries the public key of the repository and adds the source when it installs, so `sudo apt upgrade` or
 `sudo dnf upgrade` keeps Shell'Naga up to date. It adds nothing when you already set the repository up by hand, and
 removing the package removes the source it added.
+
+<details>
+<summary>Set it up by hand</summary>
 
 To set it up by hand instead, for example to start with `apt install`, use the commands below. Both check the key
 against the fingerprint in [Verify the apt key](#verify-the-apt-key) and stop if it differs. The key and the source they
@@ -96,6 +138,8 @@ fi
 rm -f "$KEY"
 ```
 
+</details>
+
 ## Verify the apt key
 
 The apt repository for Debian and Ubuntu (`https://repo.shellnaga.sh/apt`) is signed. The key is served by the same
@@ -106,6 +150,9 @@ The fingerprint of the primary key is:
 ```
 4FBF 86E4 1563 1D0A 3EBD FE0D 362B E2A7 E491 2BD8
 ```
+
+<details>
+<summary>How to check it, and the signing subkeys</summary>
 
 1. Download the key and print its fingerprint:
    ```
@@ -122,24 +169,9 @@ one can sign without any change on your machine. The primary key stays offline a
 The manual setup is in [Linux package repository](#linux-package-repository). We change this fingerprint only with a
 notice on the site and in this repository.
 
-## What's new
+</details>
 
-See the [CHANGELOG](CHANGELOG.md) or the [Releases](https://github.com/shellnaga/feedback/releases) page.
+## Links
 
-## Report a bug
-
-[Open a bug report](https://github.com/shellnaga/feedback/issues/new/choose). The form asks for the app version,
-your operating system and its version, the shell you were using and the steps to reproduce. Please do not include passwords,
-host names, keys or other personal data in logs and screenshots.
-
-## Ideas and questions
-
-Use [Discussions](https://github.com/shellnaga/feedback/discussions): feature ideas, how-to questions and
-general feedback. Please search before posting; a bug belongs in [Issues](https://github.com/shellnaga/feedback/issues).
-
-## More
-
-- [Privacy policy](https://shellnaga.sh/privacy)
-- [License agreement (EULA)](https://shellnaga.sh/eula)
-- [Security policy](SECURITY.md)
-- Contact: [support@shellnaga.sh](mailto:support@shellnaga.sh)
+[Website](https://shellnaga.sh/?utm_source=github&utm_medium=readme) · [Privacy policy](https://shellnaga.sh/privacy) ·
+[License agreement](https://shellnaga.sh/eula) · [support@shellnaga.sh](mailto:support@shellnaga.sh)
