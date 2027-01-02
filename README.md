@@ -26,7 +26,7 @@
 - **Serial, telnet and raw TCP** for routers, switches and boards.
 - **Coding agents**: a sidebar shows which one is working, waiting for you or done.
 
-The interface is in English, Spanish and Portuguese. See how it [compares with other terminals](https://shellnaga.sh/compare).
+The interface is in English, Spanish and Portuguese. See how it [compares with other terminals](https://shellnaga.sh/compare?utm_source=github&utm_medium=readme).
 
 ## Install
 
